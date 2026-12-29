@@ -1,5 +1,5 @@
-/* 富国岛亲子行 v1.0 离线缓存 Service Worker */
-const CACHE_NAME = 'phuquoc-trip-v1.0.0';
+/* 富国岛亲子行 v1.0.1 离线缓存 Service Worker */
+const CACHE_NAME = 'phuquoc-trip-v1.0.1';
 const CORE_ASSETS = [
   './',
   './index.html',

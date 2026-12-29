@@ -3030,12 +3030,12 @@
                 </div>
                 <div style="text-align:right;"><div class="f-time">15:45</div><div class="f-code">HKG 香港 T1</div></div>
               </div>
-              <div class="flight-foot"><span>随身+手提 7kg + 托运 23kg / 人</span><span style="color:var(--sunset);font-weight:600;">建议 09:00 前抵 PQC</span></div>
+              <div class="flight-foot"><span>随身+手提 7kg + 托运 23kg / 人</span><span style="color:var(--sunset);font-weight:600;">配出境快通 · 09:45 抵 PQC</span></div>
             </div>
           </div>
 
           <div class="visa-strip">
-            <strong>免签与证件提示：</strong>直飞富国岛可享 <strong>30 天免签</strong>（护照须自出行日起满 6 个月有效，且行程仅限富国岛不飞越南本土）；持中国内地护照经香港乘机备好往返电子行程单即可过境。建议提前 3 小时到机场办理值机托运。
+            <strong>免签与快通提示：</strong>直飞富国岛可享 <strong>30 天免签</strong>（护照须自出行日起满 6 个月有效，且行程仅限富国岛不飞越南本土）；持中国内地护照经香港乘机备好往返电子行程单即可过境。建议提前在 Klook / Trip.com 订 <strong>PQC 往返 VIP 快速通道</strong>（入境+出境各省 30–60 分钟排队），回程约 09:45 抵机场即可（11:05 截载）。
           </div>
         </div>
 
@@ -3190,7 +3190,7 @@
             </summary>
             <div class="acc-body">
               <div class="private-note-hint">仅保存在当前手机浏览器本地，绝不上传或公开，适合随手存机票 PNR、瑞享确认号、Trip.com PIN 与保险单号。</div>
-              <textarea id="private-notes" class="private-textarea" placeholder="例：&#10;9G501/9G502 航空预订号(PNR)：&#10;瑞享酒店确认号：&#10;Trip.com 订单号 / PIN：&#10;瑞享机场巴士预约回复：&#10;旅游险保单号与报案电话：" oninput="savePrivateNotes()"></textarea>
+              <textarea id="private-notes" class="private-textarea" placeholder="例：&#10;9G501/9G502 航空预订号(PNR)：&#10;瑞享酒店确认号：&#10;Trip.com 订单号 / PIN：&#10;PQC 往返快通对接微信/WhatsApp：&#10;瑞享机场巴士预约回复：&#10;旅游险保单号与报案电话：" oninput="savePrivateNotes()"></textarea>
               <div id="note-saved-tip" class="note-saved-tip">自动保存在本机</div>
             </div>
           </details>
@@ -3201,7 +3201,7 @@
       <section id="pane-checklist" class="tab-pane">
         <div class="progress-card">
           <div class="prog-top">
-            <span id="prog-label" class="prog-text">准备进度：0 / 16</span>
+            <span id="prog-label" class="prog-text">准备进度：0 / 17</span>
             <div class="prog-actions">
               <button type="button" class="copy-todo-btn" onclick="copyRemainingChecklist(this)">
                 <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
@@ -4488,27 +4488,27 @@
     const FIXED_DAYS = {
       1: {
         city: 'onglang',
-        title: '大年初一直飞富国岛 · 入住瑞享安顿',
-        strategy: '全天零折腾：香港 T1 乘太阳航空 9G501 直飞富国机场 → 免签入境换少量越南盾 → 酒店免费班车或 Grab 约 35–40 分钟直抵翁朗海滩瑞享酒店，吹着海风吃顿轻松晚饭早睡。',
+        title: '大年初一直飞富国岛 · VIP快通入境入住瑞享',
+        strategy: '全天零折腾：香港 T1 乘太阳航空 9G501 直飞富国机场 → VIP 入境快速通道 5–10 分钟丝滑过关 → 酒店免费班车或 Grab 约 35–40 分钟直抵翁朗海滩瑞享酒店，吃顿轻松晚饭早睡。',
         timeline: [
-          { time: '13:45 – 16:45', tag: 'rail', tagText: '✈️ 启程值机', desc: '建议 13:45 左右抵达香港国际机场 T1 办理 Sun PhuQuoc Airways 9G501 值机托运（春节出行客流大预留充足时间），16:45 准时起飞，机上含餐膳。' },
-          { time: '18:40 – 19:45', tag: 'taxi', tagText: '🛬 落地接机', desc: '当地时间 18:40 抵达富国国际机场（PQC，比香港慢 1 小时）。凭护照直飞 30 天免签快速过关取行李，在出口处兑换少量现金越南盾，搭乘提前预约的瑞享免费共享巴士或直接叫 Grab / Xanh SM（约 35–40 分钟）前往酒店。', taxiKey: 'hotel', taxiLabel: '富国岛瑞享度假酒店' },
-          { time: '20:00 – 21:30', tag: 'food', tagText: '🍽️ 酒店晚餐早休', desc: '办理海景特大床房入住（可向前台确认次日 Little Birds Club 活动表与婴儿床/护栏需求）。大年初一晚间直接留在酒店内 The Islander / Làng Chài 吃热乎晚饭或点客房送餐，早些休息迎接海岛假期。' }
+          { time: '14:15 – 16:45', tag: 'rail', tagText: '✈️ 启程值机', desc: '建议约 14:15 抵达香港国际机场 T1 办理 Sun PhuQuoc Airways 9G501 值机托运，16:45 准时起飞，机上含餐膳。' },
+          { time: '18:40 – 19:35', tag: 'taxi', tagText: '⚡ VIP快通&接机', desc: '当地时间 18:40 抵达富国国际机场（PQC，比香港慢 1 小时）。下机入入境厅后找举牌的<strong>入境快速通道（Arrival Fast Track）</strong>专员，走 VIP 优先通道 5–10 分钟丝滑免签过关，取完行李在出口换少量越南盾，搭提前预约的瑞享免费班车或 Grab / Xanh SM（约 35–40 分钟）前往酒店。', taxiKey: 'hotel', taxiLabel: '富国岛瑞享度假酒店' },
+          { time: '19:45 – 21:30', tag: 'food', tagText: '🍽️ 酒店晚餐早休', desc: '办理海景特大床房入住（可向前台确认次日 Little Birds Club 活动表与婴儿床/护栏需求）。大年初一晚间直接留在酒店内 The Islander / Làng Chài 吃热乎晚饭或点客房送餐，早些休息迎接海岛假期。' }
         ],
         meal: '首晚强推留在瑞享酒店内 The Islander 或客房送餐（推车/儿童餐椅齐备、卫生放心），免去落地再外出的奔波。',
-        tips: '至少提前 24 小时发邮件至 hb4v5@movenpick.com 确认 18:40 航班能否衔接 20:00/21:00 酒店免费班车；若需久等直接打 Grab/Xanh SM 更省精力（约 35–45 万₫）。'
+        tips: 'PQC 入境快通建议提前在 Klook / Trip.com 预订（2岁以上小童一般需按3人下单），下单后留意客服微信/WhatsApp 核对航班号；另须提前 ≥ 24h 发邮件至 hb4v5@movenpick.com 预约瑞享免费班车，或落地直接 Grab 更灵活。'
       },
       8: {
         city: 'pqc',
-        title: '海景早茶收官 · 从容直飞返港',
-        strategy: '睡到自然醒吃最后一顿海景自助早 → 08:45 左右退房出发赴 PQC 机场 → 搭乘 9G502 午后平安飞抵香港 T1，不赶早班机完美收官。',
+        title: '悠闲海景早茶 · VIP快通从容返港',
+        strategy: '不赶早！睡到自然醒吃最后一顿海景自助早 → 09:00 左右退房出发赴 PQC → 09:45 抵机场办托运 ＋ 走 VIP 出境快速通道省去初八排队 → 搭乘 9G502 轻松返港。',
         timeline: [
-          { time: '07:00 – 08:30', tag: 'food', tagText: '🥐 海景早餐打包', desc: '在 The Islander 悠闲享用最后一顿双人自助早餐与热河粉，带宝宝再看一眼翁朗海滩并做最后行李封箱（记得检查充电宝随身、防晒喷雾/大瓶洗护托运）。' },
-          { time: '08:45 – 09:30', tag: 'taxi', tagText: '🚕 赴富国机场', desc: '办理退房，搭乘提前预约的瑞享 08:00/09:00 免费机场巴士，或直接叫 Grab / Xanh SM 赴富国国际机场（春节返程车程建议留足 45–50 分钟，争取 09:15 前到机场）。', taxiKey: 'pqc', taxiLabel: '富国国际机场 PQC' },
-          { time: '12:05 – 15:45', tag: 'rail', tagText: '✈️ 平安返港', desc: '搭乘 Sun PhuQuoc Airways 9G502 飞返香港国际机场 T1（空中巴士 A321neo 含餐膳，飞行约 2 小时 40 分；婴儿推车可推至登机口托运），15:45 轻松抵港。' }
+          { time: '07:30 – 09:00', tag: 'food', tagText: '🥐 海景早餐收箱', desc: '睡到自然醒，在 The Islander 悠闲享用最后一顿双人自助早餐与热河粉，带宝宝再看一眼翁朗海滩并从容封箱（检查充电宝随身、防晒喷雾/大瓶液体托运）。' },
+          { time: '09:00 – 09:45', tag: 'taxi', tagText: '🚕 从容赴机场', desc: '09:00 左右办理退房，搭乘提前预约的瑞享免费机场巴士或直接叫 Grab / Xanh SM 前往富国国际机场（约 35–45 分钟），09:45 前轻松抵达，稳稳赶在 11:05 截载前办完托运。', taxiKey: 'pqc', taxiLabel: '富国国际机场 PQC' },
+          { time: '09:50 – 12:05', tag: 'rail', tagText: '⚡ VIP快通&登机', desc: '柜台托运完行李后，与提前预约的<strong>出境快速通道（Departure Fast Track）</strong>专员汇合，直走 VIP 快捷队丝滑通过人工出境边检（避开大年初八返程长队），随后过安检悠闲候机，12:05 乘 9G502（A321neo 含餐膳）15:45 抵香港 T1。' }
         ],
-        meal: '酒店含 2 月 13 日免费自助早餐，候机前可在 PQC 航站楼内买杯越南咖啡、面包或让宝宝吃随身小零食垫肚子。',
-        tips: '富国机场国际出发安检与边检在春节返程高峰排队较慢，务必按航空公司建议提早约 3 小时抵达机场，留足余量从容登机！'
+        meal: '酒店含 2 月 13 日免费自助早餐，快速过关后在 PQC 候机区喝杯越南冰咖啡或让宝宝吃点随身小零食即可。',
+        tips: '已配出境快通无需过早折腾，只要确保 10:00 前到机场、11:05 截载前完成值机托运即可；安检仍需走常规通道，婴儿推车可一路推至登机口托运。'
       }
     };
 
@@ -4657,8 +4657,9 @@
       }
     };
 
-    /* ================= 4. 行前清单默认项（16项热带海岛 + 3岁娃 + 春节专属，全部支持增删） ================= */
+    /* ================= 4. 行前清单默认项（17项热带海岛 + 3岁娃 + 春节专属，全部支持增删） ================= */
     const DEFAULT_CHECKLIST_ITEMS = [
+      { id: 'c17', text: '在 Klook / Trip.com 预订 PQC 富国机场往返 VIP 快速通道（入境+出境，2大1小按3人下单并加客服微信/WhatsApp）' },
       { id: 'c1',  text: '提前 ≥ 24h 发邮件至 hb4v5@movenpick.com 预约瑞享免费机场接送巴士（附 9G501/9G502 航班号与 2大1小）' },
       { id: 'c2',  text: '提前在 Klook / Trip.com 订好珍珠野生动物园、珍珠乐园、香岛缆车及烟花秀门票（春节避排队）' },
       { id: 'c3',  text: '提前 2–3 天预约春节热门海景餐厅日落位（On The Rocks / Camia / Sun Bavaria / Xin Chào）' },
@@ -5574,7 +5575,7 @@
         const modId = daySchedule[currentDay];
         pickerHtml = renderFlexPickerHtml(currentDay, modId);
         const dayBanner = meta.preDepart
-          ? `<div class="day-notice-banner info">返程前夜提示：次日 9G502 航班 12:05 起飞，建议今晚早些回瑞享整理打包并向酒店前台二次确认次日 08:45 左右机场交通。</div>`
+          ? `<div class="day-notice-banner info">返程前夜提示：次日 9G502 航班 12:05 起飞，配出境快通约 09:00 退房出发即可；今晚早些回瑞享打包并与快通专员/酒店前台确认次日接送。</div>`
           : (meta.day === 2
             ? `<div class="day-notice-banner">春节初二（越南 Tết）提示：各大度假村、珍珠乐园/动物园、日落小镇与金刚超市均照常开放，但阳东镇部分夫妻小馆可能短休，热门海景餐厅建议提前预约。</div>`
             : '');
@@ -6496,11 +6497,21 @@
         const raw = localStorage.getItem(CHECKLIST_ITEMS_KEY);
         if (raw !== null) {
           const parsed = JSON.parse(raw);
-          if (Array.isArray(parsed)) return parsed;
+          if (Array.isArray(parsed)) {
+            if (!localStorage.getItem('phuquoc_2027_migrated_ft_v1')) {
+              if (!parsed.some(it => it && it.id === 'c17')) {
+                parsed.unshift({ ...DEFAULT_CHECKLIST_ITEMS[0] });
+                saveChecklistItems(parsed);
+              }
+              localStorage.setItem('phuquoc_2027_migrated_ft_v1', '1');
+            }
+            return parsed;
+          }
         }
       } catch (e) {}
       const initItems = DEFAULT_CHECKLIST_ITEMS.map(it => ({ ...it }));
       saveChecklistItems(initItems);
+      try { localStorage.setItem('phuquoc_2027_migrated_ft_v1', '1'); } catch (e) {}
       return initItems;
     }
     function saveChecklistItems(arr) {
